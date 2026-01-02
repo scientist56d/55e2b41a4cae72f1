@@ -1,0 +1,5 @@
+Player URL:
+https://scientist56d.github.io/player/?list=https://raw.githubusercontent.com/scientist56d/55e2b41a4cae72f1/refs/heads/master/github_master.m3u8
+
+Direct Playlist URL:
+https://raw.githubusercontent.com/scientist56d/55e2b41a4cae72f1/refs/heads/master/github_master.m3u8
